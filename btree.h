@@ -1,0 +1,7 @@
+class btree{
+
+    public:
+        btree()
+        :
+        {}
+};
