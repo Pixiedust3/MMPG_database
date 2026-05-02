@@ -18,6 +18,7 @@ const uint32_t INVALID_PAGE_ID = 0xFFFFFFFF;
 
 using PageId = uint32_t;
 using Byte = uint8_t;
+using Page = uint8_t;
 using NodeType = uint8_t;
 using CellCount = uint32_t;
 using ColumnId = uint32_t;

@@ -1,6 +1,9 @@
 #include <Using.h>
 
 struct NodeHeader{
-    Page
-    PageId 
+    NodeType nodetype_;
+    CellCount cellcount_;
+    PageId parentpageid_;
+    PageId rightsiblingpageid_;
+
 };

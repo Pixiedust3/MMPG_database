@@ -1,7 +1,12 @@
-class btree{
+#include "pager.h"
+class BTree{
 
     public:
-        btree()
+        BTree(Pager& page, PageId& rootpage)
         :
         {}
+    private:
+
+         Pager& pager_;
+         PageId rootpage_;
 };
