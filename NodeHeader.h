@@ -1,6 +1,6 @@
 #include <Using.h>
 
-struct Node_header{
+struct NodeHeader{
     Page
     PageId 
 };
